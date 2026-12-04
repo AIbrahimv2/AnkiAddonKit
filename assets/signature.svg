@@ -8,6 +8,6 @@
     <path d="M188 73 C 186 42, 195 21, 201 23 C 206 25, 200 60, 200 81" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"></path>
     <path d="M214 84 C 214 56, 222 30, 230 32 C 237 34, 224 60, 222 82 C 230 64, 244 60, 246 78 C 247 86, 240 86, 240 78 C 242 64, 252 62, 256 76" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"></path>
     <path d="M256 76 C 258 64, 268 60, 271 74 C 273 84, 266 84, 266 76 C 268 62, 278 62, 282 78 C 290 64, 300 64, 300 80 C 308 64, 320 64, 322 80 C 324 86, 332 84, 334 76 C 338 62, 350 64, 354 80" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"></path>
-    <path d="M20 94 C 130 102, 280 92, 350 60" stroke="#ff2400" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M20 94 C 130 102, 280 92, 350 60" stroke="#7c5cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
   </g>
 </svg>

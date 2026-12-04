@@ -6,8 +6,8 @@ show the signature as a PNG.
     python3 tools/signature_png.py
 
 The strokes follow the text colour in the add-ons; here they're the grey
-with the same contrast on a light page and a dark one, and the red
-underline stays red. AnkiWeb is always light, but browsers that darken
+with the same contrast on a light page and a dark one, and the violet
+underline stays violet. AnkiWeb is always light, but browsers that darken
 pages (an extension, forced dark mode) leave images as they are, and the
 page can't tell, so one image has to read on both. 3x, on a transparent background. Needs Chromium
 (/Applications/Chromium.app, or set CHROMIUM).
